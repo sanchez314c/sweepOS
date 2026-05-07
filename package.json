@@ -2,13 +2,13 @@
   "name": "sweepOS",
   "version": "1.0.0",
   "description": "Linux system maintenance app with GPU/VRAM management",
-  "homepage": "https://github.com/jasonpaulmichaels/sweepOS",
+  "homepage": "https://github.com/sanchez314c/sweepOS",
   "main": "./out/main/index.js",
   "author": "Jason Paul Michaels <jason@jasonpaulmichaels.co>",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jasonpaulmichaels/sweepOS.git"
+    "url": "https://github.com/sanchez314c/sweepOS.git"
   },
   "keywords": [
     "linux",

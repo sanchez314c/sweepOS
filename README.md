@@ -21,7 +21,7 @@ Linux system maintenance app. CleanMyMac for Linux, with GPU/VRAM management.
 
 ### AppImage
 
-Download the latest `.AppImage` from [Releases](https://github.com/jasonpaulmichaels/sweepOS/releases), make it executable, and run:
+Download the latest `.AppImage` from [Releases](https://github.com/sanchez314c/sweepOS/releases), make it executable, and run:
 
 ```bash
 chmod +x SweepOS-*.AppImage
@@ -50,7 +50,7 @@ sudo dpkg -i sweepOS_*.deb
 ### Setup
 
 ```bash
-git clone https://github.com/jasonpaulmichaels/sweepOS.git
+git clone https://github.com/sanchez314c/sweepOS.git
 cd sweepOS
 npm ci
 npm run dev
