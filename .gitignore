@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build output
+out/
+dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Electron
+*.dmg
+*.snap
+
+# Archive/backup
+archive/
+*.backup.*
+
+# Pipeline artifacts
+PIPELINE_LOG.md
+AUDIT_REPORT.md
+WIRE_AUDIT.md
+
+# Logs
+*.log
+npm-debug.log*

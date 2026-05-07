@@ -1,0 +1,54 @@
+{
+  "name": "sweepOS",
+  "version": "1.0.0",
+  "description": "Linux system maintenance app with GPU/VRAM management",
+  "homepage": "https://github.com/jasonpaulmichaels/sweepOS",
+  "main": "./out/main/index.js",
+  "author": "Jason Paul Michaels <jason@jasonpaulmichaels.co>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jasonpaulmichaels/sweepOS.git"
+  },
+  "keywords": [
+    "linux",
+    "system-cleaner",
+    "disk-cleanup",
+    "gpu-monitor",
+    "vram",
+    "ollama",
+    "electron",
+    "cache-cleaner"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "build:linux": "electron-vite build && electron-builder --linux",
+    "postinstall": "electron-builder install-app-deps"
+  },
+  "dependencies": {
+    "electron-store": "^8.2.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-router-dom": "^7.15.0",
+    "zustand": "^5.0.13"
+  },
+  "devDependencies": {
+    "@electron-toolkit/preload": "^3.0.2",
+    "@electron-toolkit/utils": "^4.0.0",
+    "@tailwindcss/vite": "^4.2.4",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^4.4.1",
+    "electron": "^35.2.1",
+    "electron-builder": "^26.8.1",
+    "electron-vite": "^3.1.0",
+    "tailwindcss": "^4.2.4",
+    "typescript": "^5.8.3"
+  }
+}
