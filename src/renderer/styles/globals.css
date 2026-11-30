@@ -94,7 +94,7 @@ html, body {
 }
 
 body {
-  padding: 20px;
+  padding: 0;
   height: 100vh;
   box-sizing: border-box;
   overflow: hidden;
@@ -107,18 +107,7 @@ body {
   height: 100%;
 }
 
-body::before {
-  content: '';
-  position: fixed;
-  inset: 20px;
-  border-radius: 36px;
-  box-shadow:
-    0 4px 8px rgba(0,0,0,0.4),
-    0 8px 20px rgba(0,0,0,0.45),
-    0 14px 36px rgba(0,0,0,0.35);
-  pointer-events: none;
-  z-index: -1;
-}
+/* Rounded window shadow: drawn by the compositor (Hyprland), not CSS */
 
 /* ============================================
    SCROLLBAR — invisible at rest, visible on hover
