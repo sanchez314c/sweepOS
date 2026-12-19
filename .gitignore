@@ -37,3 +37,6 @@ WIRE_AUDIT.md
 # Logs
 *.log
 npm-debug.log*
+!.env.example
+.venv/
+venv/
